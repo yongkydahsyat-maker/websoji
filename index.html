@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soji Laundry — Express Laundry Delivery 2 Jam di Solo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#beranda" class="flex items-center gap-gutter-sm shrink-0">
+          <img
+            src="images/soji_logo.png"
+            alt="Logo Soji Laundry"
+            class="w-11 h-11 rounded-md object-cover border border-light-outline-variant"
+          >
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Soji Laundry</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">EXPRESS 2 JAM · SOLO</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#beranda" class="px-gutter-md py-gutter-sm rounded-full bg-light-secondary-container font-label text-label-lg text-light-on-secondary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Beranda</span>
+          </a>
+          <a href="#harga" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Harga</span>
+          </a>
+          <a href="#cara-kerja" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Cara Kerja</span>
+          </a>
+          <a href="#layanan" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Layanan</span>
+          </a>
+          <a href="#testimoni" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Testimoni</span>
+          </a>
+        </nav>
+
+        <a
+          href="https://wa.me/6281299474323"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change shrink-0"
+        >
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">Pesan Sekarang</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="beranda" class="bg-light-surface pt-gutter-xl pb-section">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left Editorial Copy -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+              <span
+                data-component-id="badge-status"
+                data-component-type="badge"
+                data-component-variant="status"
+                role="status"
+                class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-brand-cream text-on-brand-cream border border-light-outline-variant font-label text-label-md"
+              >
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-md">Laundry Express Delivery Terbaik di Solo (UMS &amp; Gonilan)</span>
+              </span>
+
+              <h1
+                data-component-id="typography-display"
+                data-component-type="typography"
+                data-component-variant="display"
+                data-design-text-token="display-lg"
+                class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance"
+              >
+                Express Laundry Delivery, <span class="text-light-primary">2 Jam Selesai!</span>
+              </h1>
+
+              <p
+                data-component-id="typography-body"
+                data-component-type="typography"
+                data-component-variant="body"
+                data-design-text-token="body-lg"
+                class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty"
+              >
+                Kami jemput, cuci, dan antar kembali cucian kamu dengan bersih, rapi, dan wangi tanpa ribet. Dicuci <strong class="text-light-on-surface">1 mesin untuk 1 pelanggan</strong> — tidak dicampur dengan pelanggan lain. #LaundryExpress
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <a
+                  href="https://wa.me/6281299474323"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-component-id="button-with-icon"
+                  data-component-type="button"
+                  data-component-variant="with-icon"
+                  class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-md hover:bg-light-primary-container transition-colors duration-state-change"
+                >
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Pesan via WhatsApp</span>
+                </a>
+
+                <a
+                  href="#layanan"
+                  data-component-id="button-secondary"
+                  data-component-type="button"
+                  data-component-variant="secondary"
+                  class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change"
+                >
+                  <span data-design-text-token="label-lg">Lihat Semua Layanan</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+
+              <!-- Social Proof Strip -->
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <div class="flex items-center -space-x-2">
+                  <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md border-2 border-light-surface">R</span>
+                  <span class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary flex items-center justify-center font-label text-label-md border-2 border-light-surface">N</span>
+                  <span class="w-9 h-9 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center font-label text-label-md border-2 border-light-surface">B</span>
+                  <span class="w-9 h-9 rounded-full bg-brand-cream text-on-brand-cream flex items-center justify-center font-mono text-label-sm border-2 border-light-surface tabular-nums">5.0</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-xs text-light-primary" aria-label="Rating 5 dari 5 bintang">
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Dipercaya oleh <strong class="text-light-on-surface tabular-nums">1.000+</strong> Pelanggan Puas di Solo
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Visual Frame -->
+            <div class="lg:col-span-5">
+              <div class="rounded-xl overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-lg">
+                <img
+                  src="images/soji_hero_laundry.jpg"
+                  alt="Interior outlet Soji Laundry yang bersih dengan mesin cuci modern dan handuk terlipat rapi"
+                  class="w-full h-96 object-cover"
+                >
+                <div class="p-gutter-md bg-light-surface-container-lowest border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">schedule</span>
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Buka Setiap Hari: 08.00 – 20.00 WIB</span>
+                  </div>
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">
+                    Gratis Jemput 3 Km
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Column Feature Cards -->
+          <div class="mt-gutter-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+            <div class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+              </div>
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Express 2 Jam Selesai</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Laundry kilat — cucian bersih dan rapi hanya dalam 2 jam.</p>
+            </div>
+
+            <div class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_laundry_service</span>
+              </div>
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">1 Mesin, 1 Pelanggan</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cucianmu tidak dicampur dengan pelanggan lain. Lebih higienis.</p>
+            </div>
+
+            <div class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_shipping</span>
+              </div>
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Gratis Pick-up 3 Km</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kami jemput dan antar area UMS, Gonilan, Pabelan &amp; Colomadu.</p>
+            </div>
+
+            <div class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+              <div class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+              </div>
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci Satuan &amp; Kiloan</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Melayani pakaian harian hingga jas, jaket, tas, dan bedcover.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="harga" class="py-section bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">HARGA TRANSPARAN</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Harga Transparan, Pilih Sesuai Kebutuhanmu
+              </h2>
+            </div>
+            <div class="w-16 h-1 rounded-full bg-light-primary shrink-0"></div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch pt-gutter-md">
+            <!-- Reguler -->
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="flex flex-col gap-gutter-lg">
+                <div class="w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">event_available</span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Reguler</h3>
+                  <p class="font-label text-label-md text-light-primary" data-design-text-token="label-md">2–3 hari jadi</p>
+                </header>
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Rp</span>
+                  <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">5.000</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/kg</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-md">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md shrink-0" aria-hidden="true">check</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Selesai dalam 2–3 hari</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md shrink-0" aria-hidden="true">check</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">1 mesin, 1 pelanggan — tidak dicampur</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md shrink-0" aria-hidden="true">check</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Paling hemat untuk cucian rutin</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <a
+                  href="https://wa.me/6281299474323?text=Halo%20Soji%20Laundry,%20saya%20mau%20pesan%20layanan%20Reguler"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center py-gutter-md px-gutter-lg rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change"
+                >
+                  <span data-design-text-token="label-lg">Pesan Sekarang</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Express 2 Jam (Featured) -->
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="relative h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-xl bg-light-primary-container text-light-on-primary shadow-lg"
+            >
+              <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-brand-cream text-on-brand-cream border border-light-outline-variant font-label text-label-sm shadow-sm">
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">bolt</span>
+                <span data-design-text-token="label-sm">Paling Cepat</span>
+              </span>
+
+              <div class="flex flex-col gap-gutter-lg">
+                <div class="w-12 h-12 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">schedule</span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">Express 2 Jam</h3>
+                  <p class="font-label text-label-md text-light-on-primary-container" data-design-text-token="label-md">2 JAM SELESAI</p>
+                </header>
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-primary-container" data-design-text-token="label-lg">Rp</span>
+                  <span class="font-headline text-headline-lg text-light-on-primary tabular-nums" data-design-text-token="headline-lg">10.000</span>
+                  <span class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">/kg</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-md">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-on-primary-container text-title-md shrink-0" aria-hidden="true">check</span>
+                    <span class="font-body text-body-md text-light-on-primary" data-design-text-token="body-md">Selesai hanya dalam 2 jam</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-on-primary-container text-title-md shrink-0" aria-hidden="true">check</span>
+                    <span class="font-body text-body-md text-light-on-primary" data-design-text-token="body-md">1 mesin, 1 pelanggan — tidak dicampur</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-on-primary-container text-title-md shrink-0" aria-hidden="true">check</span>
+                    <span class="font-body text-body-md text-light-on-primary" data-design-text-token="body-md">Gratis antar jemput radius 3 km</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <a
+                  href="https://wa.me/6281299474323?text=Halo%20Soji%20Laundry,%20saya%20mau%20cek%20slot%20Express%202%20Jam"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center py-gutter-md px-gutter-lg rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg shadow-sm hover:bg-brand-cream hover:text-on-brand-cream transition-colors duration-state-change"
+                >
+                  <span data-design-text-token="label-lg">Pesan Sekarang</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- One Day Service -->
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="flex flex-col gap-gutter-lg">
+                <div class="w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">wb_sunny</span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">One Day Service</h3>
+                  <p class="font-label text-label-md text-light-primary" data-design-text-token="label-md">1 hari jadi</p>
+                </header>
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Rp</span>
+                  <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">7.000</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/kg</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-md">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md shrink-0" aria-hidden="true">check</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Selesai dalam 1 hari</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md shrink-0" aria-hidden="true">check</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">1 mesin, 1 pelanggan — tidak dicampur</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-light-primary text-title-md shrink-0" aria-hidden="true">check</span>
+                    <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Tersedia layanan antar jemput</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <a
+                  href="https://wa.me/6281299474323?text=Halo%20Soji%20Laundry,%20saya%20mau%20pesan%20layanan%20One%20Day%20Service"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full inline-flex items-center justify-center py-gutter-md px-gutter-lg rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change"
+                >
+                  <span data-design-text-token="label-lg">Pesan Sekarang</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works Section -->
+      <section id="cara-kerja" class="py-section bg-light-surface">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="flex flex-col items-center text-center gap-gutter-sm mb-gutter-xl">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">CARA KERJA</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Laundry dalam 3 Langkah Mudah
+            </h2>
+            <div class="w-12 h-1 rounded-full bg-light-primary mt-gutter-xs"></div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-lg items-stretch">
+            <div class="p-gutter-xl rounded-xl bg-light-surface-container-low border border-light-outline-variant flex flex-col items-start gap-gutter-md">
+              <div class="w-full flex items-center justify-between">
+                <div class="w-12 h-12 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+                </div>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">01</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pilih Jadwal Jemput</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Hubungi WhatsApp Soji dan tentukan waktu jemput yang paling nyaman.</p>
+            </div>
+
+            <div class="p-gutter-xl rounded-xl bg-light-surface-container-low border border-light-outline-variant flex flex-col items-start gap-gutter-md">
+              <div class="w-full flex items-center justify-between">
+                <div class="w-12 h-12 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_laundry_service</span>
+                </div>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">02</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kami Cuci dengan Teliti</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pakaianmu dicuci terpisah, dikeringkan, dan disetrika dengan perawatan terbaik.</p>
+            </div>
+
+            <div class="p-gutter-xl rounded-xl bg-light-surface-container-low border border-light-outline-variant flex flex-col items-start gap-gutter-md">
+              <div class="w-full flex items-center justify-between">
+                <div class="w-12 h-12 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">checkroom</span>
+                </div>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">03</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Diantar Kembali ke Rumah</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pakaian bersih, wangi, dan rapi diantar tepat waktu ke rumah, kos, atau hotel.</p>
+            </div>
+
+            <div class="p-gutter-xl rounded-xl bg-brand-cream text-on-brand-cream border border-light-outline-variant flex flex-col items-start justify-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-surface-container-lowest text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+              </div>
+              <p class="font-body text-body-md text-on-brand-cream text-pretty" data-design-text-token="body-md">
+                Dari pakaian sehari-hari hingga bahan spesial, kami merawat setiap helai seperti milik sendiri.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our Services Section -->
+      <section id="layanan" class="py-section bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="flex flex-col items-center text-center gap-gutter-sm mb-gutter-xl">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">LAYANAN KAMI</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Perawatan Terbaik untuk Setiap Kebutuhan
+            </h2>
+            <div class="w-12 h-1 rounded-full bg-light-primary mt-gutter-xs"></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="h-full flex flex-col items-center text-center gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_laundry_service</span>
+              </div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci &amp; Lipat</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pakaian bersih, rapi, dan siap pakai.</p>
+            </article>
+
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="h-full flex flex-col items-center text-center gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+              </div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Express 2 Jam</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Solusi cepat untuk kebutuhan mendesak &amp; traveler.</p>
+            </article>
+
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="h-full flex flex-col items-center text-center gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">checkroom</span>
+              </div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci Satuan</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Perawatan khusus jas, jaket, dan kemeja formal.</p>
+            </article>
+
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="h-full flex flex-col items-center text-center gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">backpack</span>
+              </div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Tas &amp; Boneka</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pembersihan teliti sesuai material kain sensitif.</p>
+            </article>
+
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="h-full flex flex-col items-center text-center gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bed</span>
+              </div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Bedcover &amp; Sprei</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bersih menyeluruh, wangi segar, dan higienis.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Us Stats Banner -->
+      <section class="py-section bg-light-surface">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="rounded-xl bg-light-primary-container text-light-on-primary p-gutter-xl shadow-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">MENGAPA SOJI LAUNDRY</span>
+              <h2 class="font-headline text-headline-md text-light-on-primary text-balance" data-design-text-token="headline-md">
+                Lebih dari Sekadar Bersih, Kami Beri Ketenangan.
+              </h2>
+            </div>
+
+            <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-gutter-lg">
+              <div class="flex flex-col items-center text-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-headline-sm text-light-on-primary-container" aria-hidden="true">sentiment_satisfied</span>
+                <span class="font-headline text-headline-md text-light-on-primary tabular-nums" data-design-text-token="headline-md">1.000+</span>
+                <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Pelanggan Puas</span>
+              </div>
+
+              <div class="flex flex-col items-center text-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-headline-sm text-light-on-primary-container" aria-hidden="true">bolt</span>
+                <span class="font-headline text-headline-md text-light-on-primary tabular-nums" data-design-text-token="headline-md">2 Jam</span>
+                <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Layanan Express</span>
+              </div>
+
+              <div class="flex flex-col items-center text-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-headline-sm text-light-on-primary-container" aria-hidden="true">schedule</span>
+                <span class="font-headline text-headline-md text-light-on-primary tabular-nums" data-design-text-token="headline-md">98%</span>
+                <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Pengiriman Tepat Waktu</span>
+              </div>
+
+              <div class="flex flex-col items-center text-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-headline-sm text-light-on-primary-container" aria-hidden="true">local_shipping</span>
+                <span class="font-headline text-headline-md text-light-on-primary tabular-nums" data-design-text-token="headline-md">3 Km</span>
+                <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Gratis Antar Jemput</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section id="testimoni" class="py-section bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">TESTIMONI</span>
+              <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Google Reviews</h2>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs text-light-primary" aria-label="Rating 5.0 dari 5">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                <strong class="text-light-on-surface tabular-nums">5.0 dari 5</strong> berdasarkan <span class="tabular-nums">63+</span> ulasan pelanggan di Solo
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-light-primary" aria-hidden="true">
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  “Penyelamat banget buat anak kos belakang Kampus 4 UMS. Pesen Express 2 jam beneran tepat waktu, wangi, dan nggak dicampur.”
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-md">R</span>
+                <div class="flex flex-col">
+                  <span class="font-headline text-label-md text-light-on-surface" data-design-text-token="label-md">Raka Pratama</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Mahasiswa UMS</span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-light-primary" aria-hidden="true">
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  “Lagi menginap di Lorin Hotel butuh baju bersih cepat. Dijemput dan diantar lagi ke lobi dalam 2 jam, lipatannya rapi sekali.”
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-md">N</span>
+                <div class="flex flex-col">
+                  <span class="font-headline text-label-md text-light-on-surface" data-design-text-token="label-md">Nadia Kusuma</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tamu Hotel Colomadu</span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              data-component-id="card-elevated"
+              data-component-type="card"
+              data-component-variant="elevated"
+              class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-sm"
+            >
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-light-primary" aria-hidden="true">
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  “Cuci bedcover dan jas kerja di sini hasilnya selalu bersih dan harum. Admin WhatsApp juga responsif kalau mau jadwal jemput.”
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <span class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-md">B</span>
+                <div class="flex flex-col">
+                  <span class="font-headline text-label-md text-light-on-surface" data-design-text-token="label-md">Budi Santoso</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Warga Gonilan</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant pt-gutter-xl pb-24">
+      <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <img
+              src="images/soji_logo.png"
+              alt="Logo Soji Laundry"
+              class="w-10 h-10 rounded-md object-cover border border-light-outline-variant"
+            >
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Soji Laundry Express</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Laundry kilat antar jemput di Solo — Bersih, Rapi, Wangi, dan siap dalam 2 jam.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Lokasi &amp; Area Layanan</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Jl. Merak, Belakang Kampus 4 UMS, Gonilan, Sukoharjo, Jawa Tengah
+          </p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Area: UMS, Gonilan, Pabelan, Colomadu, Lorin &amp; Multazam Hotel, Edutorium
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Kontak &amp; Jam Buka</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Setiap Hari: 08.00 – 20.00 WIB
+          </p>
+          <p class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">
+            0812-9947-4323
+          </p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            sojilaundry.solo@gmail.com
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Help Pill -->
+    <a
+      href="https://wa.me/6281299474323"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Butuh Bantuan? Hubungi Soji Laundry di WhatsApp"
+      class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-gutter-md pl-gutter-lg pr-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant shadow-lg hover:border-light-primary transition-colors duration-state-change"
+    >
+      <div class="flex flex-col text-right">
+        <span class="font-headline text-label-md text-light-on-surface" data-design-text-token="label-md">Butuh Bantuan?</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Hubungi kami di WhatsApp</span>
+      </div>
+      <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      </span>
+    </a>
+
+  </div>
+</body>
+</html>
